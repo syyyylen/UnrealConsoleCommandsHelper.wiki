@@ -2,11 +2,9 @@ Welcome to the UnrealConsoleCommandsHelper wiki!
 
 This plugin provides a window designed to simply your work on Unreal when using frequently the same consoles commands.
 
-It adds a dockable window to the editor which you can fill with commands of your choice.
-
-You can them enable/disable them and hit Execute All to call them all at once.
-
-There is also a Save/Load template system with .txt files to allow you to export/import your favorites commands from a project to another.
+* It adds a dockable window to the editor which you can fill with commands of your choice.
+* You can them enable/disable them and hit Execute All to call them all at once.
+* There is also a Save/Load template system with .txt files to allow you to export/import your favorites commands from a project to another.
 
 
 I can provide support for this plugin. I have a full time job so I won't be answering instantly, but I'll do my best to answer if you have any question or issue.
