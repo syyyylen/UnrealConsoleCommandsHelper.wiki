@@ -13,3 +13,16 @@ https://github.com/syyyylen/UnrealConsoleCommandsHelper/wiki/Installation#how-to
 
 How to use Templates :
 https://github.com/syyyylen/UnrealConsoleCommandsHelper/wiki/Commands-Templates#how-to-use-console-commands-templates
+
+
+Main Window buttons :
+-Execute All : exec all the console commands ticked at once
+-Add : open a window prompt which you must fill with the new command
+-Save : save the command list as a .txt template
+-Load : open a file explorer where you can provide a .txt template that will get loaded in the window
+
+Commands buttons :
+-Checkbox : is the command enabled or not (for execute all)
+-Command is displayed in an editable box where you can edit the command
+-Execute : exec the command
+-Remove : removes the command from the list
